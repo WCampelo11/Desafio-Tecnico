@@ -1,0 +1,9 @@
+# Dependências
+/node_modules
+/backend/node_modules
+
+# Arquivos de Banco de Dados
+/backend/db.sqlite
+
+# Arquivos de ambiente
+.env

@@ -1,0 +1,121 @@
+/* Importando uma fonte do Google para deixar o texto mais bonito */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- Estilos Gerais (para a página inteira) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* A fonte que importamos */
+    background: linear-gradient(120deg, #6a11cb, #2575fc); /* Fundo da página em gradiente azul/roxo */
+    color: #333;
+    
+    /* Centraliza todo o conteúdo no meio da tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- O Card do Formulário --- */
+.form-card {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* Sombra para dar profundidade */
+    width: 100%;
+    max-width: 420px; /* Largura máxima do card */
+    text-align: center;
+}
+
+/* --- Textos (Títulos e Parágrafos) --- */
+h1 {
+    color: #6a11cb; /* Cor roxa principal */
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #6c757d;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+/* --- Grupo de Input (Label + Campo) --- */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left; /* Alinha o texto das labels à esquerda */
+}
+
+/* --- Labels e Campos de Input --- */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #495057;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s ease-in-out; /* Animação suave */
+}
+
+/* Efeito visual quando o usuário clica no campo */
+input:focus {
+    outline: none;
+    border-color: #6a11cb;
+    box-shadow: 0 0 0 4px rgba(106, 17, 203, 0.1);
+}
+
+/* --- Botão de Cadastrar --- */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    background: linear-gradient(90deg, #2575fc, #6a11cb); /* Gradiente invertido do fundo */
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+button:hover {
+    transform: translateY(-3px); /* Levanta o botão um pouquinho */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Link 'Faça Login' --- */
+.login-link {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.login-link a {
+    color: #2575fc; /* Cor azul para o link */
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+/* Classe para esconder elementos */
+.hidden {
+    display: none;
+}

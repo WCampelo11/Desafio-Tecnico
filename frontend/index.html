@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/scripts.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Sistema de identificação</title>
+</head>
+<body>
+   <body>
+    <section id="login-view">
+        <div class="form-card">
+            <h2>Bem-vindo de Volta!</h2>
+            <p class="subtitle">Acesse sua conta para ver seus pontos.</p>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit">Entrar</button>
+            </form>
+            <p class="login-link">
+                Não tem uma conta? <a href="#" id="show-register-link">Cadastre-se</a>
+            </p>
+        </div>
+    </section>
+
+    <section id="register-view" class="hidden">
+        <div class="form-card">
+            <h1>Crie sua Conta</h1>
+            <p class="subtitle">Cadastre-se para ganhar pontos por indicação!</p>
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-email">E-mail</label>
+                    <input type="email" id="register-email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-password">Senha</label>
+                    <input type="password" id="register-password" name="password" required>
+                </div>
+                <button type="submit">Cadastrar</button>
+            </form>
+            <p class="login-link">
+                Já tem uma conta? <a href="#" id="show-login-link">Faça Login</a>
+            </p>
+        </div>
+    </section><section id="profile-view" class="hidden">
+    <div class="form-card">
+        <h1 id="profile-name">Olá, [Nome do Usuário]!</h1>
+        <p class="subtitle">Bem-vindo ao nosso programa de pontos.</p>
+        
+        <div class="profile-info">
+            <h2>Sua Pontuação</h2>
+            <p id="profile-points">0 Pontos</p>
+        </div>
+
+        <div class="profile-info">
+            <h2>Seu Link de Indicação</h2>
+            <p class="subtitle-small">Compartilhe este link para ganhar pontos!</p>
+            <div class="referral-group">
+                <input type="text" id="profile-link" readonly>
+                <button id="copy-link-btn">Copiar</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+</html>
